@@ -85,7 +85,7 @@ nav .fa{
     display: none;
 }
 
-@media(max-width: 700px){
+@media(max-width: 720px){
     .text-box h1 {
     font-size: 20px;
     }
@@ -285,7 +285,7 @@ h3{
 .cta {
     margin: 100px auto;
     width: 80%;
-    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(eduford_img/banner2.jpg);
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(https://img.magnific.com/foto-gratis/estudiantes-que-usan-computadora-portatil-parque_23-2147850706.jpg?t=st=1795458374~exp=1795461974~hmac=8a154e54cbd627e4329e82f72b63c12f19ca143bd094cee7f33674cf57a9a2af&w=1480);
     background-position: center;
     background-size: cover;
     border-radius: 10px;
@@ -311,6 +311,7 @@ h3{
     width: 100%;
     text-align: center;
     padding: 30px 0;
+    background-color: #d1d1d1;
 }
 
 .footer h4{
@@ -358,6 +359,7 @@ h3{
 
 .about-col img {
     width: 100%;
+    border-radius: 20px;
 }
 
 .about-col h1 {
@@ -394,6 +396,7 @@ h3{
 
 .blog-left img {
     width: 100%;
+    border-radius: 20px;
 }
 
 .blog-left h2 {
@@ -519,7 +522,7 @@ h3{
     box-sizing: border-box;
 }
 
-@media(max-width: 700px) {
+@media(max-width: 720px) {
     /* Hace que las columnas de contacto se acomoden una debajo de otra en celular */
     .contact-us .row {
         flex-direction: column;
